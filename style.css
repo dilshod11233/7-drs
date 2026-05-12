@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.container {
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.car-content {
+    margin-left: 20px;
+    position: relative;
+    margin-top: -80px;
+}
+
+.car-content .car {
+    position: absolute;
+    margin-left: 300px;
+    animation: turbo 0.9s linear infinite;
+    width: 690px;
+    padding-top: 110px;
+    padding-left: 21px;
+}
+
+
+.car-content .whell-2 {
+    position: absolute;
+    bottom: -50;
+    left: 775px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    top: 175px;
+    animation: malebu 0.5s linear infinite;
+}
+
+.car-content .whell-1 {
+    position: absolute;
+    bottom: -50;
+    right: 720px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    top: 175px;
+    animation: malebu 0.5s linear infinite;
+}
+
+@keyframes malebu {
+    0% {}
+
+    100% {
+        rotate: 360deg;
+    }
+}
+
+@keyframes turbo {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.h1 h1 {
+    padding-top: 190px;
+    text-align: center;
+    font-size: 94px;
+    color: rgb(255, 0, 0);
+    background: linear-gradient(120deg, rgb(0, 255, 115), rgb(0, 251, 255), rgb(144, 0, 255));
+    padding: 20px;
+    border: 2px solid rgb(68, 0, 0);
+    border-radius: 60px;
+    width: 450px;
+    height: 270px;
+    margin-left: 400px;
+
+}
+
+.h1 {
+    padding: 20px;
+}
